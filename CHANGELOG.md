@@ -7,10 +7,14 @@ release whose language server it bundles.
 
 ## [Unreleased]
 
-### Changed
+## [0.5.1] - 2026-12-12
 
-- The bundled server, from Socle 0.31.0: a project built with Mill 1.4 works again (the server read
-  Mill 1.4's paths as wrong ones and could not find the test classpath).
+Bundles the language server of Socle 0.31.0.
+
+### Fixed
+
+- A project built with Mill 1.4 works again: the server read Mill 1.4's paths as wrong ones and
+  could not find the test classpath.
 
 ## [0.5.0] - 2026-11-14
 
